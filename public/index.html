@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vogue & Vellum</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Vogue and Vellum home">
+        <span class="brand-mark">V&V</span>
+        <span>Vogue & Vellum</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#products">Products</a>
+        <a href="#creators">Creators</a>
+        <a href="#brands">Brands</a>
+        <a href="#dashboard">Dashboard</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Fashion and beauty affiliate studio</p>
+          <h1>Vogue & Vellum</h1>
+          <p class="hero-copy">Curated style products, high-intent creator partnerships, and performance-ready campaigns for brands that care how they are discovered.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Explore products</a>
+            <a class="button secondary" href="#creators">Join the network</a>
+          </div>
+        </div>
+        <div class="hero-image">
+      <img src="Luxury-Handbags-for-Womens-Designer-Fashion-Large-Capacity-Casual-Tote-Bag-Sac-a-Main-Ladies-Quality-Leather-Shoulder-Bags.jpg" alt="Fashion editorial">
+    </div>
+      </section>
+
+      <section id="dashboard" class="metrics-section">
+        <div class="section-heading">
+          <p class="eyebrow">Live campaign desk</p>
+          <h2>Affiliate performance at a glance</h2>
+        </div>
+        <div class="metric-grid" aria-live="polite">
+          <article class="metric">
+            <span id="metric-products">0</span>
+            <p>Curated products</p>
+          </article>
+          <article class="metric">
+            <span id="metric-commission">0%</span>
+            <p>Average commission</p>
+          </article>
+          <article class="metric">
+            <span id="metric-leads">0</span>
+            <p>Style leads</p>
+          </article>
+          <article class="metric">
+            <span id="metric-clicks">0</span>
+            <p>Affiliate clicks</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="products" class="catalog-section">
+        <div class="section-heading">
+          <p class="eyebrow">Curated edits</p>
+          <h2>Products worth placing in the story</h2>
+        </div>
+        <div class="toolbar" aria-label="Product filters">
+          <button class="chip active" type="button" data-category="All">All</button>
+          <button class="chip" type="button" data-category="Fashion">Fashion</button>
+          <button class="chip" type="button" data-category="Beauty">Beauty</button>
+          <button class="chip" type="button" data-category="Accessories">Accessories</button>
+          <button class="chip" type="button" data-category="Wellness">Wellness</button>
+        </div>
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="split-section">
+        <div id="creators" class="panel creator-panel">
+          <div class="section-heading compact">
+            <p class="eyebrow">For creators</p>
+            <h2>Apply for affiliate access</h2>
+          </div>
+          <form id="partner-form" class="form">
+            <label>
+              Full name
+              <input name="full_name" type="text" autocomplete="name" required>
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <label>
+              Main platform
+              <select name="platform" required>
+                <option value="">Select one</option>
+                <option>Instagram</option>
+                <option>TikTok</option>
+                <option>YouTube</option>
+                <option>Newsletter</option>
+                <option>Blog</option>
+              </select>
+            </label>
+            <label>
+              Niche
+              <input name="niche" type="text" placeholder="Clean beauty, capsule wardrobe..." required>
+            </label>
+            <label>
+              Audience size
+              <input name="audience_size" type="number" min="0" step="1" value="0">
+            </label>
+            <label>
+              Pitch
+              <textarea name="message" rows="4" placeholder="Tell us what your audience loves."></textarea>
+            </label>
+            <button class="button primary full" type="submit">Submit application</button>
+            <p class="form-status" id="partner-status" role="status"></p>
+          </form>
+        </div>
+
+        <div class="panel lead-panel">
+          <div class="section-heading compact">
+            <p class="eyebrow">For shoppers</p>
+            <h2>Get the weekly style edit</h2>
+          </div>
+          <p class="panel-copy">A concise product edit with fashion finds, beauty launches, and affiliate-only savings.</p>
+          <form id="lead-form" class="form">
+            <label>
+              Email
+              <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <label>
+              Style interest
+              <select name="style_interest" required>
+                <option>Quiet luxury</option>
+                <option>Clean beauty</option>
+                <option>Statement accessories</option>
+                <option>Capsule wardrobe</option>
+              </select>
+            </label>
+            <button class="button dark full" type="submit">Join the edit</button>
+            <p class="form-status" id="lead-status" role="status"></p>
+          </form>
+          <div class="quote">
+            <span>Campaign principle</span>
+            <p>Every placement should feel like taste first, transaction second.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="brands" class="brand-section">
+        <div class="brand-copy">
+          <p class="eyebrow">For brands</p>
+          <h2>Launch with creators who already match your buyer.</h2>
+          <p>Vogue & Vellum connects fashion and beauty labels with affiliate partners, editorial product pages, tracked outbound clicks, and conversion-minded creator briefs.</p>
+        </div>
+        <form id="brand-form" class="form brand-form">
+          <label>
+            Company name
+            <input name="company_name" type="text" required>
+          </label>
+          <label>
+            Contact name
+            <input name="contact_name" type="text" autocomplete="name" required>
+          </label>
+          <label>
+            Work email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>
+            Category
+            <select name="category" required>
+              <option>Fashion</option>
+              <option>Beauty</option>
+              <option>Accessories</option>
+              <option>Wellness</option>
+            </select>
+          </label>
+          <label>
+            Budget range
+            <select name="budget">
+              <option>Under $5k</option>
+              <option>$5k-$15k</option>
+              <option>$15k-$50k</option>
+              <option>$50k+</option>
+            </select>
+          </label>
+          <label class="wide">
+            Campaign goals
+            <textarea name="goals" rows="4" required></textarea>
+          </label>
+          <button class="button primary full wide" type="submit">Request a campaign plan</button>
+          <p class="form-status wide" id="brand-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Vogue & Vellum</span>
+      <span>Affiliate marketing for fashion and beauty style products.</span>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

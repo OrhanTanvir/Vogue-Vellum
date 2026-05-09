@@ -1,0 +1,18 @@
+{
+  "name": "vogue-vellum",
+  "version": "1.0.0",
+  "description": "Full stack affiliate marketing website for Vogue & Vellum with Supabase storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "affiliate",
+    "fashion",
+    "beauty",
+    "supabase"
+  ],
+  "author": "",
+  "license": "MIT"
+}
